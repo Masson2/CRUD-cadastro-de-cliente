@@ -1,7 +1,7 @@
 Como Executar o Projeto
 
 Clonar o repositório
-- git clone https://github.com/Masson2/link-do-repositorio.git](https://github.com/Masson2/projeto.git)
+- git clone https://github.com/Masson2/CRUD-cadastro-de-cliente.git
 - cd nome-do-projeto
 
 Instalar dependências
